@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSafra Tracker | High-End Sustainability</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="siteContent">
+        <div id="printHeader" class="print-only">
+            <div class="print-header-top">
+                <h2>🌱 EcoSafra Agro</h2>
+                <span>Relatório Oficial de Diagnóstico IES</span>
+            </div>
+            <div class="print-header-info">
+                <p><strong>Projeto:</strong> Concurso Agrinho 2026 - Sustentabilidade e Tecnologia no Campo</p>
+                <p><strong>Data de Emissão do Laudo:</strong> <span id="printDate"></span></p>
+                <p><strong>Desenvolvedor:</strong> Emanuel Silva dos Santos</p>
+                <p><strong>Instituição:</strong> CECM Maria Helena T. Luciano</p>
+            </div>
+        </div>
+
+        <div class="animated-bg-container hide-on-print">
+            <div class="moving-background" id="movingBg"></div>
+            <div class="tech-overlay"></div>
+        </div>
+
+       <nav class="navbar hide-on-print">
+            <div class="nav-logo">
+                <span class="logo-icon">🌱</span> EcoSafra <span class="logo-highlight">Agro</span>
+            </div>
+            <div class="nav-links">
+                <a href="#sobre" class="nav-item btn-nav-item">Sobre</a>
+                <a href="#dashboard" class="nav-item btn-nav-item">Dashboard</a>
+                <a href="#calculadora" class="nav-item btn-nav-item">Simulador</a>
+                <a href="#tutorial" class="nav-item btn-nav-item btn-nav-tutorial">📖 Guia de Uso</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            
+            <section id="sobre" class="page-section visual-reveal hide-on-print">
+                <div class="wide-card text-center">
+                    <div class="wide-header">
+                        <h2>CONCURSO AGRINHO 2026</h2>
+                        <h1 class="main-title">Agro Forte, Futuro Sustentável</h1>
+                        <p class="section-subtitle">O equilíbrio perfeito entre a alta produtividade tecnológica e a preservação do meio ambiente.</p>
+                    </div>
+                    <div class="about-grid">
+                        <div class="about-box">
+                            <div class="about-icon">📡</div>
+                            <h3>Monitoramento IoT</h3>
+                            <p>Sistemas integrados capturam dados de sensores em campo para avaliar a saúde e eficiência ecológica do solo em tempo real.</p>
+                        </div>
+                        <div class="about-box highlight-box">
+                            <div class="about-icon">⚖️</div>
+                            <h3>Mapeamento IES</h3>
+                            <p>O Índice de Equilíbrio Sustentável cruza taxas de desperdício e regeneração, fornecendo um diagnóstico preciso e auditável.</p>
+                        </div>
+                        <div class="about-box">
+                            <div class="about-icon">🚀</div>
+                            <h3>Ações Corretivas</h3>
+                            <p>Algoritmos analisam as fraquezas operacionais da fazenda, gerando recomendações imediatas para transição à agricultura verde.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="impacto" class="page-section visual-reveal hide-on-print">
+                <div class="wide-card">
+                    <div class="wide-header text-center">
+                        <h2>IMPACTO REAL</h2>
+                        <h1 class="main-title">Transformando o seu Agronegócio</h1>
+                        <p class="section-subtitle">Veja exemplos práticos de como a tecnologia de monitoramento inteligente gera resultados imediatos no campo.</p>
+                    </div>
+                    
+                    <div class="impact-gallery">
+                        <div class="impact-card">
+                            <div class="impact-img-wrapper">
+                                <img src="agricultura-4-0-o-guia-completo-para-o-produtor-moderno.webp" alt="Agricultura 4.0">
+                            </div>
+                            <h3>Monitoramento de Precisão</h3>
+                            <p>Análise de telemetria em tempo real para identificar estresse hídrico e anomalias na lavoura com antecedência.</p>
+                        </div>
+
+                        <div class="impact-card">
+                            <div class="impact-img-wrapper">
+                                <img src="fazenda-quatro-maravilhas-melhorando-a-fazenda-na-amazonia-com-plantacao-gado-e-o-aegro.webp" alt="Gestão de Fazenda">
+                            </div>
+                            <h3>Gestão Baseada em Dados</h3>
+                            <p>Relatórios unificados que reduzem em até 30% o desperdício de insumos e aplicação de recursos.</p>
+                        </div>
+
+                        <div class="impact-card">
+                            <div class="impact-img-wrapper">
+                                <img src="rentabilidade-na-lavoura-o-guia-definitivo-para-aumentar-seus-ganhos.webp" alt="Rentabilidade">
+                            </div>
+                            <h3>Aumento de Lucratividade</h3>
+                            <p>A otimização de colheitas aliada a práticas sustentáveis que valorizam o valor de mercado do seu produto.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="calculadora" class="page-section visual-reveal hide-on-print">
+                <div class="wide-card">
+                    <div class="wide-header text-center">
+                        <h2>🧮 Calculadora de Diagnóstico Preventivo</h2>
+                        <p class="section-subtitle">Insira o volume bruto colhido da sua propriedade para conversão volumétrica de dados.</p>
+                    </div>
+                    
+                    <div class="calc-grid">
+                        <div class="calc-box">
+                            <h3>Recursos Hídricos</h3>
+                            <div class="input-group">
+                                <label for="calcWaterInt">Água Captada (m³)</label>
+                                <input type="number" id="calcWaterInt" class="premium-input" placeholder="Ex: 450">
+                            </div>
+                            <div class="input-group">
+                                <label for="calcWaterTotal">Meta de Projeto (m³)</label>
+                                <input type="number" id="calcWaterTotal" class="premium-input" placeholder="Ex: 600">
+                            </div>
+                        </div>
+
+                        <div class="calc-box">
+                            <h3>Defensivos</h3>
+                            <div class="input-group">
+                                <label for="calcBio">Área Biológica (ha)</label>
+                                <input type="number" id="calcBio" class="premium-input" placeholder="Ex: 70">
+                            </div>
+                            <div class="input-group">
+                                <label for="calcBioTotal">Área Total Lavoura (ha)</label>
+                                <input type="number" id="calcBioTotal" class="premium-input" placeholder="Ex: 100">
+                            </div>
+                        </div>
+
+                        <div class="calc-box">
+                            <h3>Manejo do Solo</h3>
+                            <div class="input-group">
+                                <label for="calcRotArea">Área Rotacionada (ha)</label>
+                                <input type="number" id="calcRotArea" class="premium-input" placeholder="Ex: 80">
+                            </div>
+                            <div class="input-group">
+                                <label for="calcRotTotal">Área Total Solo (ha)</label>
+                                <input type="number" id="calcRotTotal" class="premium-input" placeholder="Ex: 100">
+                            </div>
+                        </div>
+
+                        <div class="calc-box">
+                            <h3>Energia Limpa</h3>
+                            <div class="input-group">
+                                <label for="calcEnergyClean">KWh Fotovoltaico</label>
+                                <input type="number" id="calcEnergyClean" class="premium-input" placeholder="Ex: 2400">
+                            </div>
+                            <div class="input-group">
+                                <label for="calcEnergyTotal">Demanda Total (KWh)</label>
+                                <input type="number" id="calcEnergyTotal" class="premium-input" placeholder="Ex: 3000">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="syncCalcBtn" class="btn-report">
+                        <div class="btn-glow"></div>
+                        <span>Sincronizar e Rodar Diagnóstico Avançado</span>
+                    </button>
+                    
+                    <div id="preventiveResults" style="margin-top: 30px; padding: 20px; background: rgba(0,0,0,0.4); border-radius: 14px; border: 1px solid rgba(255,255,255,0.05); display: none;">
+                        <h4 style="font-size: 14px; text-transform: uppercase; margin-bottom: 15px; color: var(--gold-lux);">Resultados da Conversão Volumétrica</h4>
+                        <ul class="results-list" style="display: flex; flex-direction: column; gap: 10px; list-style: none;">
+                            <li>Manejo Geral das Lavouras: <strong id="lblStatusLavouras">-</strong></li>
+                            <li>Matriz Pegada de Carbono: <strong id="lblPegadaCarbono">-</strong></li>
+                            <li>Taxa de Aproveitamento Biológico: <strong id="lblAproveitamento">-</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dashboard" class="page-section visual-reveal">
+                <div class="dashboard-container">
+                    
+                    <div class="card premium-card-left print-card">
+                        <div>
+                            <div class="brand-zone">
+                                <h1 class="brand-name">Métricas Operacionais</h1>
+                                <span class="badge-pro hide-on-print">TEC</span>
+                            </div>
+                            <p class="subtitle hide-on-print">Ajuste os controles operacionais para simular o comportamento da safra.</p>
+                            <p class="subtitle print-only">Resumo dos parâmetros de telemetria coletados na propriedade.</p>
+                        </div>
+                        
+                        <div class="metric-group">
+                            <div>
+                                <div class="metric-info">
+                                    <span>Consumo de Água (Irrigação)</span>
+                                    <span id="waterValue" class="slider-value print-value">50%</span>
+                                </div>
+                                <div class="slider-wrapper water-track hide-on-print">
+                                    <input type="range" id="waterUsage" class="custom-slider" min="0" max="100" value="50">
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="metric-info">
+                                    <span>Uso de Defensivos Biológicos</span>
+                                    <span id="pesticideValue" class="slider-value print-value">50%</span>
+                                </div>
+                                <div class="slider-wrapper bio-track hide-on-print">
+                                    <input type="range" id="pesticideUsage" class="custom-slider" min="0" max="100" value="50">
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="metric-info">
+                                    <span>Área com Rotação de Culturas</span>
+                                    <span id="rotationValue" class="slider-value print-value">50%</span>
+                                </div>
+                                <div class="slider-wrapper solo-track hide-on-print">
+                                    <input type="range" id="cropRotation" class="custom-slider" min="0" max="100" value="50">
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="metric-info">
+                                    <span>Matriz Energética Limpa</span>
+                                    <span id="solarValue" class="slider-value print-value">50%</span>
+                                </div>
+                                <div class="slider-wrapper energy-track hide-on-print">
+                                    <input type="range" id="solarEnergy" class="custom-slider" min="0" max="100" value="50">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 15px; margin-top: 35px;" class="hide-on-print">
+                            <button id="calculateBtn" class="btn-report" style="flex: 1; margin-top: 0;">
+                                <div class="btn-glow"></div>
+                                <span>Otimizar</span>
+                            </button>
+                            <button id="printReportBtn" class="btn-report print-btn" style="flex: 1; margin-top: 0; border-color: var(--gold-lux); background: rgba(212, 175, 55, 0.1);">
+                                <div class="btn-glow" style="background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.8), transparent);"></div>
+                                <span>🖨️ Relatório PDF</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card right-card premium-card-right print-card">
+                        <div class="ies-header">
+                            <h2 class="ies-title">Índice de Equilíbrio (IES)</h2>
+                            <div class="ies-score-container">
+                                <span id="iesScore" class="ies-score">0</span>
+                                <span class="ies-max">/100</span>
+                            </div>
+                            <span id="levelMetric" class="status-badge">Analisando</span>
+                        </div>
+
+                        <div id="economyDisplay" class="economy-display">
+                            Economia Estimada Projetada:<br>
+                            <strong id="economyValue" class="text-neon" style="font-size: 22px;">R$ 0,00</strong>
+                        </div>
+                        <div id="badgesContainer" class="badges-container"></div>
+
+                        <div class="chart-container">
+                            <div class="chart-glow hide-on-print"></div>
+                            <div class="native-chart-container">
+                                <div class="native-chart-row">
+                                    <span class="chart-row-label">Rec. Hídricos</span>
+                                    <div class="chart-bar-bg">
+                                        <div id="barWater" class="chart-bar-fill bar-water"></div>
+                                    </div>
+                                    <span id="pctWater" class="chart-row-pct print-chart-pct">0%</span>
+                                </div>
+                                <div class="native-chart-row">
+                                    <span class="chart-row-label">BioDefensivos</span>
+                                    <div class="chart-bar-bg">
+                                        <div id="barBio" class="chart-bar-fill bar-bio"></div>
+                                    </div>
+                                    <span id="pctBio" class="chart-row-pct print-chart-pct">0%</span>
+                                </div>
+                                <div class="native-chart-row">
+                                    <span class="chart-row-label">Solo (Manejo)</span>
+                                    <div class="chart-bar-bg">
+                                        <div id="barRot" class="chart-bar-fill bar-rotation"></div>
+                                    </div>
+                                    <span id="pctRot" class="chart-row-pct print-chart-pct">0%</span>
+                                </div>
+                                <div class="native-chart-row">
+                                    <span class="chart-row-label">Energia</span>
+                                    <div class="chart-bar-bg">
+                                        <div id="barEnergy" class="chart-bar-fill bar-energy"></div>
+                                    </div>
+                                    <span id="pctEnergy" class="chart-row-pct print-chart-pct">0%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="recomendacoes" class="page-section visual-reveal">
+                <div class="wide-card print-card print-full-width">
+                    <div class="wide-header print-header-compact">
+                        <h2>💡 Parecer Técnico e Ações Corretivas</h2>
+                        <p class="section-subtitle hide-on-print">Ações sugeridas por IA para elevar o seu Índice de Equilíbrio (IES).</p>
+                    </div>
+                    <ul id="recommendationList" class="recommendation-list">
+                        <li class="loading-rec">Aguardando análise de dados... Ajuste os parâmetros e clique em Calcular.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div id="printFooter" class="print-only">
+                <div class="signature-box">
+                    <hr>
+                    <p><strong>Produtor Responsável</strong><br>Validação em Propriedade</p>
+                </div>
+                <div class="signature-box">
+                    <hr>
+                    <p><strong>Profª. Estephany C. dos Santos</strong><br>Orientadora do Projeto</p>
+                </div>
+            </div>
+
+           <section id="tutorial" class="page-section visual-reveal hide-on-print">
+                <div class="wide-card">
+                    <div class="wide-header text-center"> 
+                        <h2>📖 Guia Operacional Agro</h2>
+                        <h1 class="main-title">Como utilizar a Plataforma EcoSafra</h1>
+                        <p class="section-subtitle">Siga as instruções técnicas abaixo para extrair a máxima eficiência analítica do nosso ecossistema.</p>
+                    </div>
+                    
+                    <div id="stepByStepContent"></div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="site-footer hide-on-print">
+            <div class="footer-content">
+                <div class="footer-credits-grid">
+                    <div class="credit-item">
+                        <span class="credit-label">Desenvolvedor</span>
+                        <span class="credit-highlight text-gold">Emanuel Silva dos Santos</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-label">Orientadora</span>
+                        <span class="credit-highlight text-gold">Profª. Estephany C. dos Santos</span>
+                    </div>
+                    <div class="credit-item">
+                        <span class="credit-label">Instituição</span>
+                        <span class="credit-highlight text-neon">CECM Maria Helena T. Luciano</span>
+                    </div>
+                </div>
+                <p class="footer-legal">Agrinho 2026 • Inteligência Sustentável no Campo.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
